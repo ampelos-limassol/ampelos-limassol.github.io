@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ampelos-limassol.github.io/sitemap.xml
